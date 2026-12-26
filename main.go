@@ -1,3 +1,4 @@
+// syncgithub fetches Github repos locally
 package main
 
 import (

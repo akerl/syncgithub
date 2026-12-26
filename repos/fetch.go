@@ -36,8 +36,8 @@ func HandleRepos(config Config, repos []*github.Repository) error {
 	return nil
 }
 
-func repoExists(path string) (bool, error) {
-	_, err := os.Stat(path)
+func repoExists(p string) (bool, error) {
+	_, err := os.Stat(p)
 	if err != nil {
 		if os.IsNotExist(err) {
 			return false, nil
